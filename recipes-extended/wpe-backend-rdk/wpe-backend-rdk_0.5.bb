@@ -23,6 +23,7 @@ SRC_URI += "file://0001-Send-SIGHUP-if-compositor-is-terminated.patch"
 SRC_URI += "file://comcast-manette-gamepad-support.patch"
 SRC_URI += "file://comcast-manette-gamepad-analog-button.patch"
 SRC_URI += "file://comcast-manette-gamepad-digital-trigger-fix.patch"
+SRC_URI += "file://comcast-RDKEMW-18589-manettegamepad-support-libmanette-1.0.patch"
 
 S = "${WORKDIR}/git"
 
